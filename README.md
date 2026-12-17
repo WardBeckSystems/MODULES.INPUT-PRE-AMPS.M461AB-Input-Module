@@ -8,6 +8,12 @@ Ward-Beck Systems M461AB. Wiki page: [M461AB on WBSps.ca](https://wardbecksystem
 | [PINOUTS/](PINOUTS/) | the RTO-144 connector: connection sheets, connector layouts, rear views | 3 |
 | [KICAD/](KICAD/) | KiCad schematics traced from the drawings, the symbol, PCB projects | 1 |
 
+<!-- module data: tools/module_specs.py, tools/forum_quotes.py -->
+
+**Rumblings from the factory:** [13 answers](RUMBLINGS.md) from the Beck family: how it was made, bought and looked after.
+
+<!-- /module data -->
+
 ## Pinouts
 
 _Pinouts: the RTO-144 edge connector (connection sheets, connector layouts and rear views, strapping), and the pinout / connections drawings made from them. The module root `RTO.json` lists every contact._
